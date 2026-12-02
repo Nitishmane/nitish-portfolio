@@ -77,7 +77,7 @@
         I build and run the <span class="hl">cloud platforms</span> behind live video, connected vehicles, and data products.
       </p>
       <p class="hero__lede">
-        At Philo I built HeyClaude, an AI SRE agent that debugs production alerts on its own.
+        At Philo I built the ArgoCD integration and fail-closed proxy behind HeyClaude, an AI SRE agent that helps debug production alerts.
         Ten years across AWS, GCP, Azure, and OCI, most of it spent making Kubernetes, Terraform,
         and observability boring enough that nobody has to think about them.
       </p>
@@ -156,7 +156,7 @@
           <h3 class="role__title">Software Engineer</h3>
           <p class="role__org">Philo</p>
           <ul class="role__points">
-            <li>Built <strong>HeyClaude</strong>, an AI SRE agent that debugs production alerts by correlating ArgoCD, Grafana, GitLab, PagerDuty, and Jira, cutting root-cause analysis from <strong>hours to minutes</strong>, behind a fail-closed proxy that keeps Kubernetes Secrets out of its reach.</li>
+            <li>Built the ArgoCD integration and fail-closed read-only proxy behind <strong>HeyClaude</strong>, an AI SRE agent that debugs production alerts by correlating ArgoCD, Grafana, GitLab, PagerDuty, and Jira, cutting root-cause analysis from <strong>hours to minutes</strong>, while keeping Kubernetes Secrets out of its reach.</li>
             <li>Deployed new EKS clusters with Terraform and ArgoCD, including dedicated clusters for production workloads, and designed Transit Gateway cross-VPC networking that exposes only internal load balancers while isolating production compute and databases.</li>
             <li>Led the Grafana platform migration and v12→v13 upgrade, and owned observability for the MediaConnect and MediaLive live video ingest path.</li>
             <li>Drove the move to Okta + AWS IAM Identity Center: audited legacy IAM, closed permission gaps, and put teams on centralized, scoped-down access.</li>
@@ -390,6 +390,14 @@
         <span class="entry__kind">Talk</span>
         <span class="entry__main"><a href="https://ai4.io/speakers/">Ai4 2026</a></span>
       </li>
+      <li class="entry">
+        <span class="entry__kind">Panel</span>
+        <span class="entry__main">Ai4 2027 <span class="entry__meta">“Agentic Software Engineering: How Teams Build, Test &amp; Ship With AI,” August 5, 2027</span></span>
+      </li>
+      <li class="entry">
+        <span class="entry__kind">Talk</span>
+        <span class="entry__main">DataTune 2027 <span class="entry__meta">Nashville, March 2027</span></span>
+      </li>
     </ul>
 
     <h3 class="work__label reveal">Judging &amp; mentoring</h3>
@@ -432,7 +440,7 @@
     <ul class="entries reveal">
       <li class="entry">
         <span class="entry__kind">Peer Reviewer</span>
-        <span class="entry__main">IEEE Computer <span class="entry__meta">Reviewing manuscripts for IEEE Computer. Two reviews accepted in October 2026, due November 16, 2026.</span></span>
+        <span class="entry__main">IEEE Computer <span class="entry__meta">Three manuscript reviews, October–November 2026.</span></span>
       </li>
       <li class="entry">
         <span class="entry__kind">Technical Committee Member</span>
@@ -441,6 +449,10 @@
       <li class="entry">
         <span class="entry__kind">Technical Reviewer</span>
         <span class="entry__main">BPB Publications, <cite>Learn Go for Cloud Native</cite> <span class="entry__meta">Appointed October 20, 2026. Chapter 1 review submitted October 23, 2026 and Chapter 2 review submitted October 26, 2026, both acknowledged by the publisher.</span></span>
+      </li>
+      <li class="entry">
+        <span class="entry__kind">Technical Reviewer</span>
+        <span class="entry__main">Manning Publications, <cite>Decentralized Parallel Computing</cite> <span class="entry__meta">Reviewing the first four chapters of the book by Ryan Story. Invited November 9, 2026.</span></span>
       </li>
       <li class="entry">
         <span class="entry__kind">Reviewer Pool</span>
@@ -455,8 +467,16 @@
     <h3 class="work__label reveal">Memberships &amp; service</h3>
     <ul class="entries reveal">
       <li class="entry">
+        <span class="entry__kind">Membership</span>
+        <span class="entry__main">Senior Member, IEEE <span class="entry__meta">Elevated November 24, 2026.</span></span>
+      </li>
+      <li class="entry">
         <span class="entry__kind">Service</span>
         <span class="entry__main">IEEE Volunteering Ambassador <span class="entry__meta">Onboarded September 30, 2026. Promotes the IEEE Volunteering Platform alongside a Region Representative.</span></span>
+      </li>
+      <li class="entry">
+        <span class="entry__kind">Membership</span>
+        <span class="entry__main">FinOps Foundation <span class="entry__meta">Practitioner member, joined October 2026.</span></span>
       </li>
     </ul>
 
@@ -524,12 +544,59 @@
       </li>
       <li class="entry entry--thumb">
         <span class="entry__kind">Article</span>
+        <a class="entry__thumb entry__thumb--text" href="https://platformengineering.com/contributed-content/provisioning-went-from-weeks-to-hours-here-is-what-actually-changed/" tabindex="-1" aria-hidden="true"><span>Platform Engineering</span></a>
+        <span class="entry__main"><a href="https://platformengineering.com/contributed-content/provisioning-went-from-weeks-to-hours-here-is-what-actually-changed/">“Provisioning Went From Weeks to Hours. Here Is What Actually Changed”</a> <span class="entry__meta">Platform Engineering</span></span>
+      </li>
+      <li class="entry entry--thumb">
+        <span class="entry__kind">Article</span>
         <a class="entry__thumb entry__thumb--text" href="https://vmblog.com/bylines/2027-prediction-ai-agents-join-the-on-call-rotation/" tabindex="-1" aria-hidden="true"><span>VMblog</span></a>
         <span class="entry__main"><a href="https://vmblog.com/bylines/2027-prediction-ai-agents-join-the-on-call-rotation/">“2027 Prediction: AI Agents Join the On-Call Rotation”</a> <span class="entry__meta">VMblog</span></span>
+      </li>
+      <li class="entry entry--thumb">
+        <span class="entry__kind">Article</span>
+        <a class="entry__thumb entry__thumb--text" href="https://www.apmdigest.com/watching-ai-agent-think-instrumenting-slack-assistant-opentelemetry" tabindex="-1" aria-hidden="true"><span>APMdigest</span></a>
+        <span class="entry__main"><a href="https://www.apmdigest.com/watching-ai-agent-think-instrumenting-slack-assistant-opentelemetry">“Watching an AI Agent Think: Instrumenting a Slack Assistant with OpenTelemetry”</a> <span class="entry__meta">APMdigest</span></span>
+      </li>
+      <li class="entry entry--thumb">
+        <span class="entry__kind">Article</span>
+        <a class="entry__thumb entry__thumb--text" href="https://www.devopsdigest.com/letting-llm-draft-our-terraform-drift-fixes-twelve-weeks-production" tabindex="-1" aria-hidden="true"><span>DEVOPSdigest</span></a>
+        <span class="entry__main"><a href="https://www.devopsdigest.com/letting-llm-draft-our-terraform-drift-fixes-twelve-weeks-production">“Letting an LLM Draft Our Terraform Drift Fixes: Twelve Weeks in Production”</a> <span class="entry__meta">DEVOPSdigest</span></span>
+      </li>
+      <li class="entry entry--thumb">
+        <span class="entry__kind">Article</span>
+        <a class="entry__thumb entry__thumb--text" href="https://dzone.com/articles/treating-webscrapers-like-production-services" tabindex="-1" aria-hidden="true"><span>DZone</span></a>
+        <span class="entry__main"><a href="https://dzone.com/articles/treating-webscrapers-like-production-services">“Treating Web Scrapers Like Production Services”</a> <span class="entry__meta">DZone</span></span>
+      </li>
+      <li class="entry entry--thumb">
+        <span class="entry__kind">Article</span>
+        <a class="entry__thumb entry__thumb--text" href="https://techstrong.ai/contributed-content/apples-minions-turn-idle-macs-into-a-gpu-cloud-the-design-lesson-is-the-watchdog/" tabindex="-1" aria-hidden="true"><span>Techstrong.ai</span></a>
+        <span class="entry__main"><a href="https://techstrong.ai/contributed-content/apples-minions-turn-idle-macs-into-a-gpu-cloud-the-design-lesson-is-the-watchdog/">“Apple's Minions Turn Idle Macs Into a GPU Cloud. The Design Lesson Is the Watchdog.”</a> <span class="entry__meta">Techstrong.ai</span></span>
+      </li>
+      <li class="entry entry--thumb">
+        <span class="entry__kind">Article</span>
+        <a class="entry__thumb entry__thumb--text" href="https://cloudnativenow.com/contributed-content/dedicated-clusters-per-workload-when-shared-stops-paying/" tabindex="-1" aria-hidden="true"><span>Cloud Native Now</span></a>
+        <span class="entry__main"><a href="https://cloudnativenow.com/contributed-content/dedicated-clusters-per-workload-when-shared-stops-paying/">“Dedicated Clusters per Workload: When Shared Stops Paying”</a> <span class="entry__meta">Cloud Native Now</span></span>
+      </li>
+      <li class="entry entry--thumb">
+        <span class="entry__kind">Article</span>
+        <a class="entry__thumb entry__thumb--text" href="https://venturebeat.com/orchestration/how-to-cut-the-cost-of-running-ai-agents-by-reserving-frontier-models-for-tasks-that-require-judgment" tabindex="-1" aria-hidden="true"><span>VentureBeat</span></a>
+        <span class="entry__main"><a href="https://venturebeat.com/orchestration/how-to-cut-the-cost-of-running-ai-agents-by-reserving-frontier-models-for-tasks-that-require-judgment">“How to cut the cost of running AI agents by reserving frontier models for tasks that require judgment”</a> <span class="entry__meta">VentureBeat</span></span>
       </li>
       <li class="entry">
         <span class="entry__kind">Paper</span>
         <span class="entry__main"><a href="https://edas.info/web/southeastcon2026/program.html">“Design, Implementation, and Evaluation of a Cloud Native Real-Time Distributed System Using Kubernetes and AWS”</a> <span class="entry__meta">IEEE SoutheastCon 2026, peer reviewed. Nitish Mane and Kapil Jadhav</span></span>
+      </li>
+      <li class="entry">
+        <span class="entry__kind">Paper</span>
+        <span class="entry__main">“Stable Names Over Ephemeral Load Balancers: Cluster-Scoped DNS Delegation and Privately Routable Endpoints for Kubernetes Ingress” <span class="entry__meta">IEEE CCWC 2027, peer reviewed, accepted. Nitish Mane and Anuja Tike</span></span>
+      </li>
+      <li class="entry">
+        <span class="entry__kind">Paper</span>
+        <span class="entry__main">“Who Watches the Agents? Layered Enforcement of Monitoring Integrity for Autonomous Coding Agents” <span class="entry__meta">IEEE CCWC 2027, peer reviewed, accepted. Nitish Mane and Anuja Tike</span></span>
+      </li>
+      <li class="entry">
+        <span class="entry__kind">Paper</span>
+        <span class="entry__main">“Deploying MCP for AI-Driven Platform Engineering: A Production Experience Report” <span class="entry__meta">ITNG 2027, accepted as a Regular Paper (Springer). Nitish Mane and Sangharsh Agarwal</span></span>
       </li>
       <li class="entry">
         <span class="entry__kind">Journal</span>
@@ -582,6 +649,10 @@
       <li class="entry">
         <span class="entry__kind">Quoted</span>
         <span class="entry__main"><a href="https://smartechdaily.com/key-lessons-from-negotiating-cloud-slas-insights-from-multiple-leaders/">“Key Lessons from Negotiating Cloud SLAs: Insights from Multiple Leaders”</a> <span class="entry__meta">Smartech Daily</span></span>
+      </li>
+      <li class="entry">
+        <span class="entry__kind">Quoted</span>
+        <span class="entry__main"><a href="https://www.dice.com/career-advice/quiet-dashboards-hidden-dependencies-how-to-retire-a-legacy-system-safely">“Quiet Dashboards, Hidden Dependencies: How to Retire a Legacy System Safely”</a> <span class="entry__meta">Dice</span></span>
       </li>
     </ul>
   </section>
